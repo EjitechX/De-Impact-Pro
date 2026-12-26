@@ -35,3 +35,9 @@ html,body{overflow-x:clip;max-width:100%}.section *{min-width:0}img,input,select
 .photo-strip img{flex:0 0 min(80%,320px);height:260px;object-fit:cover;scroll-snap-align:start}
 .product-strip{margin:0}.product-strip img{flex:0 0 100%;height:190px}
 [hidden]{display:none!important}h2:empty,p:empty,#heroSlogan:empty{display:none}nav a{white-space:nowrap}@media(min-width:701px) and (max-width:1100px){nav{flex-wrap:wrap;justify-content:center;gap:8px 12px;font-size:11px}}
+
+.hero-brand{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 28px}
+.hero-visual,.portrait-frame,.feature-image{height:auto}.portrait-frame:after{display:none}
+.portrait-frame img,.about-image img,.feature-image img,.product-card img,.gallery-grid img,.photo-strip img,.product-strip img{height:auto;object-fit:contain;filter:none}
+.about-image .image-caption{position:static}
+.gallery-grid,.photo-strip{align-items:flex-start}
