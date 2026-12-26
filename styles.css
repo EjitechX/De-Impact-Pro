@@ -46,3 +46,4 @@ html,body{overflow-x:clip;max-width:100%}.section *{min-width:0}img,input,select
 .gallery-caption{max-width:620px;margin:28px auto 0;text-align:center;font-size:16px;line-height:1.7;color:#d9d3c7;white-space:pre-line}
 .hero-visual .hero-logo{position:absolute;left:0;bottom:-20px;z-index:3;margin:0}
 .portrait-frame img{display:block;width:100%;height:auto}
+.portrait-frame{transform:translate(20px,20px);box-shadow:none}.hero-visual{margin-bottom:80px}.hero-visual .hero-logo{position:absolute;left:-14px;bottom:-84px;width:96px;height:96px;margin:0;z-index:3}
