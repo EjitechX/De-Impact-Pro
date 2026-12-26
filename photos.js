@@ -4,6 +4,8 @@ const tags=list=>list.map(s=>`<img src="${safe(s)}" alt="" loading="lazy">`).joi
 const baseRender=render;
 render=function(){baseRender();
 for(const [key,sel] of Object.entries(spots)){const box=document.querySelector(sel);if(!box)continue;let strip=box.querySelector('.photo-strip');if(!strip){strip=document.createElement('div');strip.className='photo-strip';box.append(strip)}strip.innerHTML=tags(photos(data.photos?.[key]))}
+let cap=$('.gallery-caption');if(!cap){cap=document.createElement('p');cap.className='gallery-caption';document.querySelector('.gallery-grid').after(cap)}cap.textContent=data.galleryCaption??'Emmanuel Akachukwu, the person behind the brand. Storyteller, student entrepreneur and digital marketing coach, helping people move ahead with practical skills.';
+$('#heroLogo').src=data.logo||'assets/logo.webp';
 const real=(data.testimonials||[]).filter(t=>t.quote?.trim()&&t.quote!=='Add the exact approved testimonial here.');
 $('#testimonials').hidden=!real.length;
 $('#testimonialGrid').innerHTML=real.map(t=>`<article class="testimonial-card"><div class="quote">“</div><p>${safe(t.quote)}</p><b>${safe(t.name)}</b><small>${safe(t.role||'')}</small></article>`).join('');

@@ -41,3 +41,6 @@ html,body{overflow-x:clip;max-width:100%}.section *{min-width:0}img,input,select
 .portrait-frame img,.about-image img,.feature-image img,.product-card img,.gallery-grid img,.photo-strip img,.product-strip img{height:auto;object-fit:contain;filter:none}
 .about-image .image-caption{position:static}
 .gallery-grid,.photo-strip{align-items:flex-start}
+
+.hero-visual{flex-direction:column}.hero-visual .hero-logo{position:static;width:120px;height:120px;margin-top:36px;flex:none}
+.gallery-caption{max-width:620px;margin:28px auto 0;text-align:center;font-size:16px;line-height:1.7;color:#d9d3c7;white-space:pre-line}
